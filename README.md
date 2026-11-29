@@ -1,6 +1,7 @@
 # PiliPlus外播版
 
 PiliPlus 外播版（ExtPlayer）—— 支持自动调用外部播放器播放的 PiliPlus 客户端。
+目前仅针对Quest3适配
 
 ## 下载
 
