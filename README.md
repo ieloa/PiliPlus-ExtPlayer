@@ -4,9 +4,9 @@ PiliPlus 外播版（ExtPlayer）—— 支持调用外部播放器播放的 Pil
 
 ## 下载
 
-请前往 [Releases](https://github.com/ieloa/PiliPlus-ExtPlayer/releases) 页面下载安装包：
+前往 [Releases](https://github.com/ieloa/PiliPlus-ExtPlayer/releases/tag/v2.2.1) 下载安装包：
 
-- `PiliPlus外播版_v2.2.1.apk`
+- [PiliPlus-ExtPlayer_v2.2.1.apk](https://github.com/ieloa/PiliPlus-ExtPlayer/releases/download/v2.2.1/PiliPlus-ExtPlayer_v2.2.1.apk)
 
 ## 版本信息
 
