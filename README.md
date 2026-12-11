@@ -1,21 +1,14 @@
 # PiliPlus外播版
 
-PiliPlus 外播版（ExtPlayer）—— 支持自动调用外部播放器播放的 PiliPlus 客户端。
-目前仅针对 Quest3 适配。
+PiliPlus 外播版是基于 PiliPlus 的第三方客户端，支持调用兼容的外部播放器播放视频。当前主要针对 Meta Quest 3 适配，实际兼容性取决于设备和所用播放器。
 
 ## 下载
 
-前往 [Releases](https://github.com/ieloa/PiliPlus-ExtPlayer/releases/tag/v2.2.1) 下载安装包：
+前往 [最新发布](https://github.com/ieloa/PiliPlus-ExtPlayer/releases/latest)，在发布附件（Assets）中下载 APK。更新日志及文件校验值以该发布页为准。
 
-- [PiliPlus-ExtPlayer_v2.2.1.apk](https://github.com/ieloa/PiliPlus-ExtPlayer/releases/download/v2.2.1/PiliPlus-ExtPlayer_v2.2.1.apk)
+## 源码
 
-## 版本信息
-
-- 版本：2.2.1
-- 文件：PiliPlus_2.2.1_ExtPlayer.apk
-- SHA-256：`b378105407eb1bfb28a408b1d3ce53cc6216c58e9b88cec6869e5c750b35d64c`
-
-> 本仓库仅分发 APK 安装包，除外部播放器调用适配外，不对应用内容作任何修改。
+如需构建，请下载发布页单独上传的 GPL 源码压缩包（文件名以 `_GPL-Source.zip` 结尾）。该附件与发布的 APK 对应；GitHub 自动生成的 `Source code` 归档不一定与安装包对应。
 
 ## 许可证
 
